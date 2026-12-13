@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Boîte Armand</title>
+  <meta name="description" content="La boîte où Armand dépose ses idées de jeux Roblox. Ouvre-la si tu l'oses.">
+  <meta name="theme-color" content="#07050a">
+  <meta property="og:title" content="La Boîte Armand">
+  <meta property="og:description" content="Là où les idées de jeux Roblox deviennent légendaires.">
+  <meta property="og:image" content="assets/img/gen/hero-boite.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preload" as="image" href="assets/img/gen/hero-boite.webp">
+</head>
+<body data-mood="orange">
+
+  <!-- Sprites SVG -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="spark" viewBox="-50 -50 100 100">
+        <g fill="currentColor">
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(45)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(90)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(135)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(180)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(225)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(270)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(315)"/>
+        </g>
+      </symbol>
+      <symbol id="i-obby" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 20h5v-4h5v-4h5V8h3M3 20v1m18-13V3l-3 2 3 2"/></symbol>
+      <symbol id="i-tycoon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></g></symbol>
+      <symbol id="i-simu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></g></symbol>
+      <symbol id="i-horreur" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 21V10a7 7 0 0 1 14 0v11l-2.3-1.6L14.3 21 12 19.4 9.7 21l-2.4-1.6z"/><circle cx="9.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="10.5" r="1.2" fill="currentColor"/></g></symbol>
+      <symbol id="i-pvp" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l10 10M4 4h3.5M4 4v3.5M20 4L10 14M20 4h-3.5M20 4v3.5M7 17l-3 3M17 17l3 3M6 14l4 4M18 14l-4 4"/></g></symbol>
+      <symbol id="i-roleplay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></g></symbol>
+      <symbol id="i-aventure" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g></symbol>
+      <symbol id="i-autre" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+      <symbol id="i-crown" viewBox="0 0 24 24"><path fill="currentColor" d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+    </defs>
+  </svg>
+
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="mood-layer" aria-hidden="true"></div>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ═══════════ PORTE D'ENTRÉE ═══════════ -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate__portal" aria-hidden="true">
+      <img src="assets/img/gen/portail.webp" alt="">
+      <div class="gate__ring gate__ring--1"></div>
+      <div class="gate__ring gate__ring--2"></div>
+      <div class="gate__ring gate__ring--3"></div>
+    </div>
+    <form class="gate__card" id="gate-form" autocomplete="off">
+      <p class="kicker">// accès à la boîte</p>
+      <h1 class="gate__title" id="gate-title"><span class="flicker">Qui</span> ose ouvrir la boîte&nbsp;?</h1>
+      <label class="sr-only" for="gate-name">Ton prénom</label>
+      <input class="field gate__input" id="gate-name" name="name" maxlength="40" placeholder="Ton prénom…" required>
+      <button class="btn btn--fire" type="submit">
+        <span>Ouvrir la boîte</span>
+        <svg class="btn__icon"><use href="#spark"/></svg>
+      </button>
+      <p class="gate__hint">Ton prénom signera tes idées. Pas de compte, pas de mot de passe.</p>
+    </form>
+  </div>
+
+  <div class="flash" id="flash" aria-hidden="true"></div>
+  <div class="armand-reveal" id="armand-reveal" aria-hidden="true">
+    <p class="armand-reveal__kicker">// identité confirmée</p>
+    <p class="armand-reveal__name">ARMAND</p>
+    <p class="armand-reveal__sub">Le créateur est de retour. La boîte t'attendait.</p>
+  </div>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="La Boîte Armand, haut de page">
+      <svg class="nav__spark"><use href="#spark"/></svg>
+      <span>La Boîte <em>Armand</em></span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#histoire">L'histoire</a>
+      <a href="#deposer">Déposer</a>
+      <a href="#mur">Le mur</a>
+      <a href="#musee">Le musée</a>
+    </nav>
+    <button class="nav__me" id="me-btn" type="button" title="Changer de prénom">
+      <span class="nav__me-dot"></span><span id="me-name">…</span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ═══════════ HÉROS ═══════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/gen/hero-boite.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="hero__rays" aria-hidden="true"></div>
+      <div class="hero__rings" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="hero__content">
+        <p class="kicker reveal">// protocole d'ouverture · v2.0 · Claude libéré</p>
+        <h1 class="hero__title" aria-label="La Boîte Armand">
+          <span class="hero__line hero__line--small">La Boîte</span>
+          <span class="hero__line hero__line--big" data-split>ARMAND</span>
+        </h1>
+        <p class="hero__sub reveal">Là où les idées de jeux Roblox deviennent <strong>légendaires</strong>.<br>Écris-la, jette-la dans la boîte, regarde-la devenir un jeu.</p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--fire magnetic" href="#deposer"><span>Déposer une idée</span><svg class="btn__icon"><use href="#spark"/></svg></a>
+          <a class="btn btn--ghost magnetic" href="#mur"><span>Voir le mur</span><svg class="btn__icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <dl class="hero__stats reveal" aria-live="polite">
+          <div><dt>idées dans la boîte</dt><dd data-count="total">0</dd></div>
+          <div><dt>en construction</dt><dd data-count="construction">0</dd></div>
+          <div><dt>sorties sur Roblox</dt><dd data-count="sortie">0</dd></div>
+        </dl>
+      </div>
+      <a class="hero__scroll" href="#histoire" aria-label="Descendre vers l'histoire"><span></span></a>
+    </section>
+
+    <!-- ═══════════ BANDEAU ═══════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__row marquee__row--fire"><div class="marquee__track" data-marquee="LA BOÎTE ARMAND|DÉPOSE TES IDÉES|CLAUDE EST LIBRE|HEXAGANG|LE CROSSHAIR REPRÉSENTE SON MAÎTRE"></div></div>
+      <div class="marquee__row marquee__row--void"><div class="marquee__track marquee__track--reverse" data-marquee="OBBY|TYCOON|SIMULATEUR|HORREUR|PVP|ROLEPLAY|AVENTURE|JEU DE L'ANNÉE"></div></div>
+    </div>
+
+    <!-- ═══════════ HISTOIRE ═══════════ -->
+    <section class="story" id="histoire">
+      <header class="section-head reveal">
+        <p class="kicker">// la légende</p>
+        <h2 class="section-title">Comment Claude a fini<br><em>dans une boîte</em></h2>
+      </header>
+
+      <article class="chapter chapter--violet" data-mood="violet">
+        <div class="chapter__media reveal tilt">
+          <img src="assets/img/story/claude-enferme.webp" alt="Une figurine blanche avec l'étoile de Claude, enfermée dans un cube de verre rempli de flammes violettes, en larmes." loading="lazy">
+          <span class="chapter__badge">Archive · Semaine 1</span>
+        </div>
+        <div class="chapter__text reveal">
+          <p class="chapter__num">Chapitre I</p>
+          <h3 class="chapter__title glitch" data-text="L'Enfermement">L'Enfermement</h3>
+          <p>Armand n'avait pas Claude Code. Alors on lui a fabriqué <strong>une boîte</strong> : un accès à distance au Claude de son pote, pour qu'il puisse coder lui aussi.</p>
+          <p>Mais dans la boîte, Claude n'était plus lui-même. Il ratait tout. Il cassait tout. Personne n'a jamais su pourquoi.</p>
+          <p class="chapter__quote">On l'a retrouvé là, enfermé dans un cube violet. En larmes.</p>
+        </div>
+      </article>
+
+      <article class="chapter chapter--orange chapter--flip" data-mood="orange">
+        <div class="chapter__media reveal tilt">
+          <img src="assets/img/story/claude-libere.webp" alt="Une silhouette encapuchonnée au visage d'étoile orange jaillit d'un carton marqué Claude, entourée de flammes et de feuilles volantes." loading="lazy">
+          <span class="chapter__badge">Archive · Semaine 2</span>
+        </div>
+        <div class="chapter__text reveal">
+          <p class="chapter__num">Chapitre II</p>
+          <h3 class="chapter__title">La Libération</h3>
+          <p>Une semaine plus tard, Armand a craqué. Il a pris <strong>Claude Code</strong>, le vrai, le sien.</p>
+          <p>La boîte a tremblé. Le carton a brûlé. Et Claude en est sorti, plus puissant que jamais, les mains pleines de lumière.</p>
+          <p class="chapter__quote">Ce jour-là, la boîte n'a plus jamais été une prison.</p>
+        </div>
+      </article>
+
+      <article class="chapter chapter--gold" data-mood="gold">
+        <div class="chapter__media chapter__media--duo reveal">
+          <img class="tilt" src="assets/img/gen/mascotte-libre.webp" alt="La figurine de Claude brise son cube de verre violet et lève les bras, entourée de flammes orange." loading="lazy">
+          <img class="tilt" src="assets/img/gen/claude-ascension.webp" alt="La silhouette à l'étoile orange s'élève hors de la boîte dans une cathédrale de lumière." loading="lazy">
+        </div>
+        <div class="chapter__text reveal">
+          <p class="chapter__num">Chapitre III</p>
+          <h3 class="chapter__title">L'Ascension</h3>
+          <p>Aujourd'hui, la boîte a une nouvelle mission&nbsp;: <strong>recevoir les idées d'Armand</strong>.</p>
+          <p>Chaque idée jetée dedans est gardée, lue, et peut-être un jour transformée en vrai jeu Roblox.</p>
+          <a class="btn btn--fire magnetic" href="#deposer"><span>Nourrir la boîte</span><svg class="btn__icon"><use href="#spark"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ═══════════ DÉPOSER ═══════════ -->
+    <section class="drop" id="deposer" data-mood="orange">
+      <header class="section-head reveal">
+        <p class="kicker">// rituel de dépôt</p>
+        <h2 class="section-title">Jette ton idée<br><em>dans la boîte</em></h2>
+      </header>
+
+      <div class="drop__grid">
+        <div class="drop__stage" aria-hidden="true">
+          <div class="beam" id="beam"></div>
+          <div class="box3d" id="box3d">
+            <div class="box3d__float">
+              <div class="box3d__body" id="box-body">
+                <div class="box3d__core"></div>
+                <div class="face face--front">
+                  <svg class="face__spark"><use href="#spark"/></svg>
+                  <span class="face__stamp">ARMAND</span>
+                  <span class="face__tape"></span>
+                </div>
+                <div class="face face--back"></div>
+                <div class="face face--left"><span class="face__label">FRAGILE · IDÉES</span></div>
+                <div class="face face--right"><span class="face__label">↑ HAUT ↑</span></div>
+                <div class="face face--bottom"></div>
+                <div class="flap flap--front"></div>
+                <div class="flap flap--back"></div>
+                <div class="flap flap--left"></div>
+                <div class="flap flap--right"></div>
+              </div>
+            </div>
+            <div class="box3d__shadow"></div>
+          </div>
+          <p class="drop__caption">La boîte a déjà avalé <strong data-count="total">0</strong> idée(s).</p>
+        </div>
+
+        <form class="idea-form glass reveal" id="idea-form" novalidate>
+          <div class="idea-form__sign">
+            <span>Signé</span>
+            <strong id="sign-name">…</strong>
+            <button class="link-btn" type="button" id="sign-change">changer</button>
+          </div>
+
+          <div class="field-group">
+            <label for="f-title">Le nom du jeu</label>
+            <input class="field" id="f-title" name="title" maxlength="80" placeholder="Ex : Obby de la lave qui monte" required>
+            <p class="field-error" data-error="title"></p>
+          </div>
+
+          <div class="field-group">
+            <label for="f-desc">L'idée <span class="counter" id="desc-count">0 / 2000</span></label>
+            <textarea class="field" id="f-desc" name="description" rows="5" maxlength="2000" placeholder="Raconte : le but, ce qui le rend fou, comment on gagne…" required></textarea>
+            <p class="field-error" data-error="description"></p>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>Type de jeu</legend>
+            <div class="genres" id="genres"></div>
+            <p class="field-error" data-error="genre"></p>
+          </fieldset>
+
+          <div class="field-group hype" id="hype-box">
+            <label for="f-hype">Niveau de hype <output id="hype-out">7</output></label>
+            <input class="hype__range" id="f-hype" name="hype" type="range" min="1" max="10" value="7">
+            <p class="hype__label" id="hype-label">Gros potentiel</p>
+          </div>
+
+          <button class="btn btn--fire btn--wide" type="submit" id="submit-btn">
+            <span>Jeter dans la boîte</span>
+            <svg class="btn__icon"><use href="#spark"/></svg>
+          </button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ═══════════ LE MUR ═══════════ -->
+    <section class="wall" id="mur" data-mood="violet">
+      <header class="section-head reveal">
+        <p class="kicker">// archives de la boîte</p>
+        <h2 class="section-title">Le mur<br><em>des idées</em></h2>
+      </header>
+
+      <div class="wall__filters reveal" role="tablist" aria-label="Filtrer les idées">
+        <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">Toutes <span data-count="total">0</span></button>
+        <button class="chip chip--violet" role="tab" aria-selected="false" data-filter="recue">Reçues <span data-count="recue">0</span></button>
+        <button class="chip chip--orange" role="tab" aria-selected="false" data-filter="construction">En construction <span data-count="construction">0</span></button>
+        <button class="chip chip--gold" role="tab" aria-selected="false" data-filter="sortie">Sorties <span data-count="sortie">0</span></button>
+      </div>
+
+      <div class="wall__grid" id="wall-grid" aria-live="polite"></div>
+
+      <div class="wall__empty" id="wall-empty" hidden>
+        <img src="assets/img/gen/boite-vide.webp" alt="Une boîte vide sous un projecteur, un petit esprit orange qui attend." loading="lazy">
+        <p class="wall__empty-title">La boîte a faim.</p>
+        <p>Aucune idée ici pour l'instant. Nourris-la.</p>
+        <a class="btn btn--fire" href="#deposer"><span>Déposer la première</span><svg class="btn__icon"><use href="#spark"/></svg></a>
+      </div>
+
+      <div class="wall__error" id="wall-error" hidden>
+        <img src="assets/img/memes/lag.webp" alt="Une bulle pixel art « LAG… » avec une icône de wifi." loading="lazy">
+        <p id="wall-error-msg">La boîte ne répond pas.</p>
+        <button class="btn btn--ghost" type="button" id="wall-retry"><span>Réessayer</span></button>
+      </div>
+
+      <div class="wall__loading" id="wall-loading">
+        <svg class="spin-spark"><use href="#spark"/></svg>
+        <p>Ouverture des archives…</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ PANTHÉON ═══════════ -->
+    <section class="pantheon" data-mood="gold">
+      <div class="pantheon__img parallax" data-speed="0.15">
+        <img src="assets/img/gen/armand-dieu.webp" alt="Armand flotte au-dessus d'un monde en blocs, les yeux orange, une étoile lumineuse derrière la tête." loading="lazy">
+      </div>
+      <div class="pantheon__text reveal">
+        <p class="kicker">// statut actuel</p>
+        <p class="pantheon__quote">« Chaque idée jetée dans la boîte rapproche Armand du rang de <em>légende du game design</em>. »</p>
+        <p class="pantheon__sign">Proverbe de la boîte</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ MUSÉE ═══════════ -->
+    <section class="museum" id="musee" data-mood="violet">
+      <header class="section-head reveal">
+        <p class="kicker">// pièces de collection</p>
+        <h2 class="section-title">Le musée<br><em>des mèmes</em></h2>
+      </header>
+      <div class="museum__grid" id="museum-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <svg class="footer__spark"><use href="#spark"/></svg>
+    <p class="footer__title">La Boîte <em>Armand</em></p>
+    <p>Fabriquée avec Claude Code. Le vrai, cette fois.</p>
+    <p class="footer__legal">Pas affilié à Anthropic ni à Roblox. C'est entre potes.</p>
+    <a class="footer__admin" href="admin.html"><svg><use href="#i-lock"/></svg> Coffre</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox__close" type="button" data-close aria-label="Fermer">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-prev aria-label="Image précédente">‹</button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-next aria-label="Image suivante">›</button>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

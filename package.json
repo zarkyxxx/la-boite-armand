@@ -1,0 +1,9 @@
+{
+  "name": "la-boite-armand",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/ideas.test.mjs",
+    "test:db": "node tests/db.smoke.mjs"
+  }
+}

@@ -1,0 +1,55 @@
+/* Le Coffre — page admin */
+.admin main { padding: 110px 5vw 80px; }
+.admin__tag { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--violet-2); }
+.admin__tag svg { width: 15px; height: 15px; }
+
+.vault { display: grid; grid-template-columns: 1.3fr 1fr; gap: 50px; align-items: center; max-width: 1200px; margin: 0 auto; min-height: calc(100svh - 200px); }
+.vault__img { position: relative; border-radius: 28px; overflow: hidden; box-shadow: 0 0 0 1px rgba(197, 139, 255, .25), 0 0 140px -30px var(--violet); transition: transform 1.2s var(--ease-out), filter 1.2s ease, opacity 1s ease; }
+.vault__img img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.vault__lock { position: absolute; left: 50%; top: 50%; width: 22%; aspect-ratio: 1; margin: -11% 0 0 -11%; color: rgba(255, 190, 110, .0); transition: color .4s; }
+.vault.is-unlocking .vault__lock { color: rgba(255, 220, 160, .9); filter: drop-shadow(0 0 30px var(--orange)); animation: unlock-spin 1.2s var(--ease-out) forwards; }
+.vault.is-unlocking .vault__img { transform: scale(1.06); filter: brightness(1.4); }
+.vault.is-unlocking .vault__form { opacity: 0; transform: translateY(20px); transition: all .6s ease; }
+.vault.is-denied .vault__form { animation: shake .5s; }
+@keyframes unlock-spin { to { transform: rotate(540deg) scale(1.4); opacity: 0; } }
+.vault__form { padding: 34px; }
+.vault__title { font-family: var(--serif); font-weight: 900; font-size: clamp(2.6rem, 5vw, 3.8rem); line-height: 1; margin: 0 0 24px; color: #efe2ff; text-shadow: 0 0 30px rgba(139, 61, 255, .8); }
+.vault__form .field { margin-bottom: 14px; font-size: 1.1rem; letter-spacing: .08em; }
+
+.console { max-width: 1200px; margin: 0 auto; }
+.console__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 40px; }
+.console__stats { display: flex; gap: 26px; margin: 0; }
+.console__stats div { display: flex; flex-direction: column-reverse; }
+.console__stats dt { font-family: var(--mono); font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.console__stats dd { margin: 0; font-family: var(--serif); font-weight: 800; font-size: 2.2rem; line-height: 1; }
+.console__filters { margin-bottom: 24px; }
+.console__list { display: flex; flex-direction: column; gap: 14px; }
+
+.row {
+  --tone: var(--violet);
+  display: grid; grid-template-columns: 1fr auto; gap: 20px; padding: 22px 24px; border-radius: 20px;
+  background: linear-gradient(160deg, rgba(30, 20, 40, .9), rgba(12, 8, 18, .92));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone) 40%, transparent) inset;
+  animation: card-in .6s var(--ease-out) both; animation-delay: var(--d, 0s);
+}
+.row[data-status="construction"] { --tone: var(--orange); }
+.row[data-status="sortie"] { --tone: var(--gold); }
+.row__meta { font-family: var(--mono); font-size: .75rem; color: var(--muted); letter-spacing: .06em; margin: 0 0 6px; }
+.row__meta strong { color: var(--gold); font-weight: 600; }
+.row__title { font-family: var(--serif); font-weight: 800; font-size: 1.45rem; line-height: 1.1; margin: 0 0 8px; overflow-wrap: anywhere; }
+.row__desc { margin: 0; color: #cbc0d4; white-space: pre-line; overflow-wrap: anywhere; font-size: .95rem; }
+.row__ctrl { display: flex; flex-direction: column; gap: 10px; width: 280px; }
+.row__ctrl select, .row__ctrl input { padding: 11px 14px; font-size: .9rem; }
+.row__ctrl select { appearance: none; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--orange-2) 50%), linear-gradient(135deg, var(--orange-2) 50%, transparent 50%); background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.row__ctrl select option { background: #160f1e; }
+.row__btns { display: flex; gap: 8px; }
+.row__btns .btn { flex: 1; padding: 11px 14px; font-size: .88rem; }
+.btn--danger { color: #ffd0d6; background: rgba(255, 60, 90, .12); box-shadow: 0 0 0 1px rgba(255, 90, 110, .45) inset; }
+.btn--danger:hover { background: rgba(255, 60, 90, .3); }
+.console__empty { text-align: center; color: var(--muted); padding: 40px; }
+
+@media (max-width: 860px) {
+  .vault { grid-template-columns: 1fr; }
+  .row { grid-template-columns: 1fr; }
+  .row__ctrl { width: 100%; }
+}

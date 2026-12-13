@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Coffre · La Boîte Armand</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07050a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body data-mood="violet" class="admin">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="spark" viewBox="-50 -50 100 100">
+        <g fill="currentColor">
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(45)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(90)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(135)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(180)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(225)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(270)"/>
+          <rect x="-6.5" y="-47" width="13" height="40" rx="6.5" transform="rotate(315)"/>
+        </g>
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+    </defs>
+  </svg>
+
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="mood-layer" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="flash" id="flash" aria-hidden="true"></div>
+
+  <header class="nav is-scrolled">
+    <a class="nav__logo" href="./">
+      <svg class="nav__spark"><use href="#spark"/></svg>
+      <span>La Boîte <em>Armand</em></span>
+    </a>
+    <span class="admin__tag"><svg><use href="#i-lock"/></svg> Le Coffre</span>
+    <button class="nav__me" type="button" id="logout" hidden>Verrouiller</button>
+  </header>
+
+  <main>
+    <section class="vault" id="vault">
+      <div class="vault__img">
+        <img src="assets/img/gen/coffre-admin.webp" alt="Une immense porte de coffre-fort en carton et or, verrouillée par une étoile orange.">
+        <svg class="vault__lock" aria-hidden="true"><use href="#spark"/></svg>
+      </div>
+      <form class="vault__form glass" id="vault-form" autocomplete="off">
+        <p class="kicker">// accès réservé au gardien</p>
+        <h1 class="vault__title">Le Coffre</h1>
+        <label class="sr-only" for="code">Code secret</label>
+        <input class="field" id="code" type="password" placeholder="Code secret" required autocomplete="current-password">
+        <button class="btn btn--fire btn--wide" type="submit"><span>Déverrouiller</span><svg class="btn__icon"><use href="#spark"/></svg></button>
+        <p class="form-status" id="vault-status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="console" id="console" hidden>
+      <header class="console__head">
+        <div>
+          <p class="kicker">// salle des idées</p>
+          <h1 class="section-title">Le Coffre<br><em>est ouvert</em></h1>
+        </div>
+        <dl class="console__stats" id="stats"></dl>
+      </header>
+      <div class="console__filters">
+        <input class="field" id="search" type="search" placeholder="Chercher une idée, un auteur…">
+      </div>
+      <div class="console__list" id="list"></div>
+    </section>
+  </main>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
